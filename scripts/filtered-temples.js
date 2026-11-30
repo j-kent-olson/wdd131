@@ -96,5 +96,3 @@ const temples = [
     "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3329.jpg"
     }
 ];
-
-for temple in temples
