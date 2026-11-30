@@ -97,9 +97,8 @@ const temples = [
     }
 ];
 
-createTempleCard();
-
-function createTempleCard() {
+function createTempleCard(temples) {
+    document.querySelector("#photo-grid").innerHTML = "";
     temples.forEach(temple => {
         let card = document.createElement("section");
         let name = document.createElement("h3");
@@ -125,3 +124,38 @@ function createTempleCard() {
         document.querySelector("#photo-grid").appendChild(card);
     });
 }
+
+createTempleCard(temples);
+
+const homeLink = document.querySelector("#home");
+const oldLink = document.querySelector("#old");
+const newLink = document.querySelector("#new");
+const largeLink = document.querySelector("#large");
+const smallLink = document.querySelector("#small");
+const filterTitle = document.querySelector('main h1')
+
+oldLink.addEventListener("click", () => {
+    createTempleCard(temples.filter(temple => parseInt(temple.dedicated) < 1900));
+    filterTitle.textContent = "Old"
+});
+
+newLink.addEventListener("click", () => {
+    createTempleCard(temples.filter(temple => parseInt(temple.dedicated) > 2000));
+    filterTitle.textContent = "New"
+});
+
+largeLink.addEventListener("click", () => {
+    createTempleCard(temples.filter(temple => temple.area > 90000));
+    filterTitle.textContent = "Large"
+});
+
+smallLink.addEventListener("click", () => {
+    createTempleCard(temples.filter(temple => temple.area < 10000));
+    filterTitle.textContent = "Small"
+})
+
+homeLink.addEventListener("click", () => {
+    createTempleCard(temples);
+    filterTitle.textContent = "Home"
+})
+
