@@ -83,6 +83,7 @@ main section {
     border: 1px solid black;
     width: 270px;
     margin: 5px;
+    background-color: rgb(233, 233, 233);
 }
 
 main section h3 {
