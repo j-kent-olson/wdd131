@@ -68,12 +68,6 @@ header nav ul li a {
 main {
     max-width: 800px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-}
-
-main h1 {
-    grid-column: 1 / 4;
 }
 
 main figure {
@@ -81,7 +75,7 @@ main figure {
     text-align: center;
 }
 
-main figure img {
+img {
     width: 15rem;
 }
 
@@ -98,4 +92,9 @@ footer {
 
 #menu {
     display: none;
+}
+
+#photo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
 }
