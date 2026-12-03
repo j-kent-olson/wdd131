@@ -1,0 +1,132 @@
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+:root {
+    --main-color: rgb(0, 0, 255);
+    --accent-color: rgb(255, 0, 0);
+    --secondary-background-color: rgb(156, 156, 156);
+    --font-color: rgb(0 0 0);
+    --secondary-font-color: rgb(255 255 255);
+}
+
+body {
+    margin: 0;
+    display: grid;
+    grid-template-rows: max-content 1fr max-content;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: .5rem;
+    background-color: var(--secondary-background-color);
+}
+
+header img {
+    width: 5rem;
+    height: auto;
+    margin-right: 1rem;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+main section {
+    margin: 1rem;
+}
+
+main section h2 {
+    color: var(--main-color)
+}
+
+.color{
+    width: 140px;
+    height: 5rem;
+    box-sizing: border-box;
+}
+
+.color-text {
+    margin: 0 auto;
+    padding: .5rem;
+}
+
+.grid {
+    display: grid;
+}
+
+#color-section {
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+#color-section h2 {
+    grid-column: 1 / -1;
+}
+
+#color-section .grid {
+    margin: .5rem;
+    border: 1px solid var(--secondary-background-color);
+    justify-content: center;
+    text-align: center;
+    border-radius: 1.5rem;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+#wireframes figure {
+    text-align: center;
+}
+
+#desktop img {
+    height: auto;
+    width: 800px;
+}
+
+#mobile img {
+    height: auto;
+    width: 500px;
+}
+
+#blue {
+    background-color: var(--main-color);
+}
+
+#red {
+    background-color: var(--accent-color);
+}
+
+#grey {
+    background-color: var(--secondary-background-color);
+}
+
+#black {
+    background-color: var(--font-color);
+}
+
+#white {
+    background-color: var(--secondary-font-color);
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: var(--secondary-background-color);
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    color: var(--secondary-font-color)
+}
