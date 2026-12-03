@@ -13,7 +13,7 @@
 :root {
     --main-color: rgb(0, 0, 255);
     --accent-color: rgb(255, 0, 0);
-    --secondary-background-color: rgb(156, 156, 156);
+    --secondary-background-color: rgb(117, 117, 117);
     --font-color: rgb(0 0 0);
     --secondary-font-color: rgb(255 255 255);
 }
@@ -128,5 +128,5 @@ footer {
     height: 50px;
     justify-content: center;
     align-items: center;
-    color: var(--secondary-font-color)
+    color: var(--secondary-font-color);
 }
