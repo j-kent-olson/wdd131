@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+:root {
+    --primary-color: rgb(44, 30, 151);
+    --secondary-color: rgb(208, 208, 208);
+    --font-color: rgb(0 0 0);
+    --secondary-font-color: rgb(255 255 255);
+}
+
+body {
+    margin: 0;
+    display: grid;
+    grid-template-rows: max-content 1fr max-content;
+    min-height: 100vh;
+}
+
+header {
+    width: 100%;
+    text-align: center;
+    background-color: var(--primary-color);
+}
+
+header h1 {
+    margin: .5rem;
+    color: var(--secondary-font-color);
+}
+
+main {
+    max-width: 30rem;
+    margin: 1rem auto;
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+input[type="checkbox"] {
+    width: 1rem;
+    height: 1rem;
+    margin-top: .5rem;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: var(--primary-color);
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    color: var(--secondary-font-color)
+}
+
+.radio {
+    display: grid;
+    margin-bottom: 1rem;
+}
+
+.checkbox {
+    display: grid;
+    margin-bottom: 1rem;
+}
+
+#product-name {
+    display: block;
+    border: 1px solid black;
+    width: 100%;
+    height: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#date {
+    display: block;
+    border: 1px solid black;
+    width: 100%;
+    height: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
