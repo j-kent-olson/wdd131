@@ -17,31 +17,34 @@
         <h1>Product Review</h1>
     </header>
     <main>
-        <label for="product-name">Product Name</label>
-        <select id="product-name" name="product-name" required>
-            <option disabled selected>Select a Product</option>
-        </select>
-        <div class="radio">
-            <p>Overall Rating</p>
-            <label><input type="radio" name="rating" value="1" id="one-star" required>★</label>
-            <label><input type="radio" name="rating" value="2" id="two-star" required>★★</label>
-            <label><input type="radio" name="rating" value="3" id="three-star" required>★★★</label>
-            <label><input type="radio" name="rating" value="4" id="four-star" required>★★★★</label>
-            <label><input type="radio" name="rating" value="5" id="five-star" required>★★★★★</label>
-        </div>
-        <label for="date">Date of Installation</label>
-        <input type="date" id="date" name="date" required>
-        <div class="checkbox">
-            <p>Select all features you found useful</p>
-            <p>(Check all that apply)</p>
-            <label><input type="checkbox" name="feature" value="Durability" id="durability">Durability</label>
-            <label><input type="checkbox" name="feature" value="Ease" id="ease">Ease of Use</label>
-            <label><input type="checkbox" name="feature" value="Performance" id="performance">Performance</label>
-            <label><input type="checkbox" name="feature" value="Design" id="design">Design</label>
-        </div>
-        <label>Written Review (optional)<textarea id="review" name="review" placeholder="Write review here..." rows="5"></textarea></label>
-        <label>Name:<input type="text" id="username" name="username"></label>
-        <button type="submit">Submit Form</button>
+        <form method="get" action="review.html">
+            <label for="product-name">Product Name</label>
+            <select id="product-name" name="product-name" required>
+                <option disabled selected>Select a Product</option>
+            </select>
+            <div class="radio">
+                <p>Overall Rating</p>
+                <label><input type="radio" name="rating" value="1" id="one-star" required>★</label>
+                <label><input type="radio" name="rating" value="2" id="two-star" required>★★</label>
+                <label><input type="radio" name="rating" value="3" id="three-star" required>★★★</label>
+                <label><input type="radio" name="rating" value="4" id="four-star" required>★★★★</label>
+                <label><input type="radio" name="rating" value="5" id="five-star" required>★★★★★</label>
+            </div>
+            <label for="date">Date of Installation</label>
+            <input type="date" id="date" name="date" required>
+            <div class="checkbox">
+                <p>Select all features you found useful</p>
+                <p>(Check all that apply)</p>
+                <label><input type="checkbox" name="feature" value="Durability" id="durability">Durability</label>
+                <label><input type="checkbox" name="feature" value="Ease" id="ease">Ease of Use</label>
+                <label><input type="checkbox" name="feature" value="Performance" id="performance">Performance</label>
+                <label><input type="checkbox" name="feature" value="Design" id="design">Design</label>
+            </div>
+            <label>Written Review (optional)<textarea id="review" name="review" placeholder="Write review here..." rows="5"></textarea></label>
+            <label>Name:<input type="text" id="username" name="username"></label>
+            <button type="submit">Submit Form</button>
+        </form>
+        
     </main>
     <footer>
         <p>©<span id="currentyear"></span> | Kent Olson | Arizona</p>
