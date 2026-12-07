@@ -40,9 +40,10 @@
                 <label><input type="checkbox" name="feature" value="Performance" id="performance">Performance</label>
                 <label><input type="checkbox" name="feature" value="Design" id="design">Design</label>
             </div>
-            <label>Written Review (optional)<textarea id="review" name="review" placeholder="Write review here..." rows="5"></textarea></label>
-            <label>Name:<input type="text" id="username" name="username"></label>
-            <p>* = required</p>
+            <label for="review">Written Review (optional)</label>
+            <textarea id="review" name="review" placeholder="Write review here..." rows="5"></textarea>
+            <label>Name: <input type="text" id="username" name="username" placeholder="Your name..."></label>
+            <p id="legend">* = required</p>
             <button type="submit">Submit Form</button>
         </form>
         
