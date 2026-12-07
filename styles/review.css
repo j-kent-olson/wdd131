@@ -35,6 +35,40 @@ header h1 {
     color: var(--secondary-font-color);
 }
 
+main {
+    margin: 1rem auto;
+}
+
+section {
+    text-align: center;
+    border: 3px solid var(--secondary-color);
+    border-radius: 10px;
+    padding: .5rem;
+}
+section h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+main section p {
+    margin: .5rem;
+    font-size: 1.5rem;
+}
+
+a {
+    display: block;
+    text-decoration: none;
+    color: var(--secondary-font-color);
+    background-color: var(--primary-color);
+    border-radius: 5px;
+    padding: .5rem;
+    margin-top: 1rem;
+}
+
+a:hover {
+    background-color: rgb(78, 78, 197);
+}
+
 footer {
     display: flex;
     flex-direction: column;
