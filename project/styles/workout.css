@@ -26,9 +26,9 @@ body {
 }
 
 header {
+    flex-direction: row;
     display: flex;
     align-items: center;
-    justify-content: center;
     margin: 0;
     padding: .5rem;
     background-color: var(--secondary-background-color);
@@ -39,10 +39,16 @@ header img {
     width: 5rem;
     height: auto;
     margin-right: 1rem;
+    align-self: flex-start;
+}
+
+header h1 {
+    justify-self: center;
 }
 
 header ul {
     display: flex;
+    justify-self: self-end;
 }
 
 header ul li {
@@ -52,6 +58,7 @@ header ul li {
 header ul li a {
     text-decoration: none;
     color: var(--secondary-font-color);
+    background-color: var(--accent-color);
 }
 
 main {
