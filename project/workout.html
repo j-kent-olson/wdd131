@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kent's Workout Builder</title>
     <link rel="stylesheet" href="styles/workout.css">
+    <script src="scripts/workout.js" defer></script>
     <meta name="author" content="Kent Olson">
     <meta name="description" content="Here you can build a workout out plan tailored to you. We will get you strong in no time.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,11 +25,14 @@
     <main>
         <h2>Workout Builder</h2>
         <form>
-            <label></label>
-            <input type="">
+            <label for="age">Age</label>
+            <input type="range" name="age" id="age" min="0" max="100" step="1">
+            <label for="weight">Weight</label>
+            <input type="range" name="weight" id="weight" min="0" max="400" step="1">
+            <label><input type="radio" name="gender" value="m" id="male" required>Male</label>
+            <label><input type="radio" name="gender" value="f" id="female" required>Female</label>
         </form>
-        <div>
-            
+        <div id="workout">
         </div>
     </main>
     <footer>
