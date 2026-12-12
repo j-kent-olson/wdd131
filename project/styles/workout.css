@@ -28,9 +28,6 @@ body {
 header {
     flex-direction: row;
     display: flex;
-    align-items: center;
-    margin: 0;
-    padding: .5rem;
     background-color: var(--secondary-background-color);
     color: var(--secondary-font-color);
 }
@@ -39,20 +36,26 @@ header img {
     width: 5rem;
     height: auto;
     margin-right: 1rem;
-    align-self: flex-start;
+    justify-self: flex-start;
 }
 
 header h1 {
-    justify-self: center;
+    text-align: center;
+    align-self: center;
 }
 
 header ul {
     display: flex;
-    justify-self: self-end;
+
+    justify-items: center;
+    text-align: center;
+    justify-self: flex-end;
 }
 
 header ul li {
     list-style: none;
+    margin: .25rem;
+    padding: .25rem;
 }
 
 header ul li a {
@@ -64,6 +67,11 @@ header ul li a {
 main {
     max-width: 800px;
     margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    margin: 1rem;
 }
 
 footer {
