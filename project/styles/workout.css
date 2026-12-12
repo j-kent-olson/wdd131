@@ -11,9 +11,9 @@
 }
 
 :root {
-    --main-color: rgb(255, 0, 0);
-    --accent-color: rgb(117, 117, 117);
-    --secondary-background-color: rgb(0, 0, 255);
+    --main-color: rgb(231, 0, 0);
+    --accent-color: rgb(84, 84, 84);
+    --secondary-background-color: rgb(0, 0, 179);
     --font-color: rgb(0 0 0);
     --secondary-font-color: rgb(255 255 255);
 }
